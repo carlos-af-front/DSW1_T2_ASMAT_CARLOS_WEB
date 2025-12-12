@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca - T2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Biblioteca</h1>
+
+<h2>Libros</h2>
+<button onclick="cargarLibros()">Lista libros</button>
+
+<ul id="listaLibros"></ul>
+
+<h3>Registra libro</h3>
+<input id="title" placeholder="Título">
+<input id="author" placeholder="Autor">
+<input id="isbn" placeholder="ISBN">
+<input id="stock" placeholder="Stock" type="number">
+<button onclick="crearLibro()">Guardar</button>
+
+<hr>
+
+<h2>Préstamos</h2>
+<input id="bookId" placeholder="ID del libro" type="number">
+<input id="studentName" placeholder="Nombre del estudiante">
+<button onclick="crearPrestamo()">Prestar</button>
+
+<script src="script.js"></script>
+</body>
+</html>
